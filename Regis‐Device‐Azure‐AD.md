@@ -20,3 +20,4 @@ Username & Password saya Japri di Chat!
 
 **(3.) I will request a Temporary Access Pass (TAP) from the administrator. The TAP allows you to bypass the password requirement temporarily and proceed to the next step to sync/register the Microsoft Authenticator app that you have installed on your mobile device.**
 **Please note that the TAP is valid for 120 minutes and can only be used once. Once the TAP has been used, do not close the browser page until the sync/registration process is fully completed. If you close the browser page before completing the process, the TAP cannot be used again.**
+<img width="265" height="124" alt="image" src="https://github.com/user-attachments/assets/e07b1a42-78dd-4b90-99eb-ea86e53c483e" />
