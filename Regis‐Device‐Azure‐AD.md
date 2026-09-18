@@ -8,7 +8,7 @@ Welcome to the Regis-Device-Azure-AD wiki!
 <img width="581" height="475" alt="image" src="https://github.com/user-attachments/assets/9d7ff111-9f24-4907-ad85-a1d6c93780fa" />
 Username & Password saya Japri di Chat!
 
-**(2.) Open a web browser, such as Microsoft Edge, Google Chrome, Mozilla Firefox, or any other supported browser. Then, enter the following address: https://aka.ms/mysecurityinfo**
+**(2.) Open a web browser, such as Microsoft Edge, Google Chrome, Mozilla Firefox, or any other supported browser. Then, enter the following address: https://aka.ms/mysecurityinfo
 **<img width="581" height="475" alt="image" src="https://github.com/user-attachments/assets/9d7ff111-9f24-4907-ad85-a1d6c93780fa" /> 
 
 
